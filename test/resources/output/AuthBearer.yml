@@ -1,10 +1,10 @@
 openapi: 3.0.0
 info:
   title: AuthBearer
-  description: Collection to test authorization global
+  description: Collection to test authorization global.
   version: 1.0.0
 servers:
-  - url: https://api.io
+  - url: 'https://api.io'
 components:
   securitySchemes:
     bearerAuth:
